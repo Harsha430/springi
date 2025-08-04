@@ -2,8 +2,6 @@
 
 A modern, full-stack AI chatbot application built with Spring Boot and React, featuring a ChatGPT-like interface and persistent chat history.
 
-![Springi Screenshot](https://via.placeholder.com/800x400/212121/ffffff?text=Springi+AI+Chatbot)
-
 ## ✨ Features
 
 - 🤖 **AI-Powered Conversations** - Powered by Google Gemini AI
